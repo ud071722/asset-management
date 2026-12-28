@@ -56,6 +56,25 @@
 .steps{padding:15px}
 .step,.step:last-child{grid-template-columns:62px minmax(0,1fr);gap:10px;padding:14px}
 }
+.budget-panel{background:#fff;border:1px solid #cdd9e8;border-radius:18px;overflow:hidden;box-shadow:0 5px 20px #233b5c0a}
+.budget-panel>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;cursor:pointer;padding:19px 22px;font-weight:800;font-size:1.13rem}
+.budget-panel>summary::-webkit-details-marker{display:none}
+.budget-panel>summary::after{content:"+";display:grid;place-items:center;flex:none;width:33px;height:33px;border-radius:10px;background:#eaf2ff;color:#2563eb;font-size:1.4rem;line-height:1}
+.budget-panel[open]>summary::after{content:"−"}
+.budget-panel>summary:focus-visible{outline:3px solid #2563eb;outline-offset:-4px}
+.budget-content{padding:0 22px 22px}
+.budget-intro,.budget-note{color:#64748b;font-size:.85rem;line-height:1.6}
+.budget-table-wrap{overflow-x:auto;border:1px solid #e3eaf3;border-radius:12px}
+.budget-table{width:100%;border-collapse:collapse;font-size:.88rem}
+.budget-table th,.budget-table td{padding:11px 13px;text-align:left;border-bottom:1px solid #e8eef5;vertical-align:top}
+.budget-table th{background:#f3f7fc;color:#435a77;font-size:.8rem}
+.budget-table tr:last-child td{border-bottom:0}
+.budget-table td:nth-child(2){white-space:nowrap;font-weight:700}
+.budget-total{margin-top:14px;padding:14px;border-radius:12px;background:#eef5ff;color:#224f97;font-weight:800}
+.budget-note a{color:#2458a5}
+@media(max-width:660px){.budget-panel>summary{padding:16px}.budget-content{padding:0 15px 16px}.budget-table th,.budget-table td{padding:9px;font-size:.8rem}}
+.step .support-note{font-size:.82rem;line-height:1.6}
+.budget-compare{margin-top:16px;padding:16px;border:1px solid #dce7f7;border-radius:12px;background:#f8fbff}.budget-compare h3{margin:0 0 10px;font-size:.95rem}.compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.compare-grid div{background:#fff;border:1px solid #e2eaf4;border-radius:10px;padding:11px}.compare-grid span,.compare-grid small{display:block;color:#64748b;font-size:.78rem}.compare-grid strong{display:block;margin:4px 0;color:#2454a0;font-size:1.02rem}.budget-compare p{margin:10px 0 0;color:#64748b;font-size:.8rem;line-height:1.55}@media(max-width:420px){.compare-grid{grid-template-columns:1fr}}
 </style></head>
 <body>
 <header class="hero"><div class="wrap">
@@ -73,7 +92,8 @@
 <section class="section"><h2>날짜별 여행 흐름</h2><p class="sub"><span class="badge">확정</span> 예약 또는 사용자 확인 &nbsp; <span class="badge pending">확인 필요</span> 아직 정하지 않은 이동·시간</p>
 <div class="day-list">
 <article class="day" id="day1"><div class="day-title"><div class="date">02.20</div><div class="dow">토요일 · DAY 1</div><div class="theme">후쿠오카로 출발</div></div><div class="steps">
-<div class="step"><div class="time">18:15<br>→ 19:35</div><div><h3>인천 → 후쿠오카 <span class="badge">항공 예약</span></h3><p>ZE649 · 후쿠오카 도착 후 입국하고 숙소로 이동합니다.</p></div></div>
+<div class="step"><div class="time">15:15</div><div><h3>제1터미널 발렛 차량 맡기기 <span class="badge">예약 완료</span></h3><p>일반 주차대행 · 단기주차장 지하 1층 A구역 15에서 접수해요. 18:15 항공편 출발 전 여유를 두고 이동하세요.</p><div class="links"><a href="https://maxerve-mparking.com/valet/" target="_blank" rel="noopener">발렛 이용 안내 ↗</a></div></div></div>
+<div class="step"><div class="time">18:15<br>→ 19:35</div><div><h3>인천 → 후쿠오카 <span class="badge">항공 예약</span></h3><p>ZE649 · 인천 제1터미널 출발. 후쿠오카 도착 후 입국하고 숙소로 이동합니다.</p></div></div>
 <div class="step"><div class="time pending">도착 후</div><div><h3>공항 → 텐진 <span class="badge pending">이동편 미정</span></h3><p>국제선 도착 후 이동편과 늦은 체크인 조건을 확인해요.</p><div class="links"><a href="https://www.fukuoka-airport.jp/access/bus2.html" target="_blank" rel="noopener">공항 연결버스 안내 ↗</a></div></div></div>
 <div class="step"><div class="time">1박</div><div><h3>호텔 몬토레 라 스루 후쿠오카 <span class="badge">숙박 확인</span></h3><p>2/20~21 · 객실·요금·체크인 상세는 예약 내역에서 확인</p><div class="links"><a href="https://www.hotelmonterey.co.jp/kr/lasoeur_fukuoka/" target="_blank" rel="noopener">호텔 공식 사이트 ↗</a><a href="https://www.google.com/maps?cid=4690382155335311520" target="_blank" rel="noopener">📍 구글 지도 ↗</a></div></div></div></div></article>
 <article class="day" id="day2"><div class="day-title"><div class="date">02.21</div><div class="dow">일요일 · DAY 2</div><div class="theme">유후인으로</div></div><div class="steps">
@@ -91,12 +111,27 @@
 <div class="step"><div class="time">숙박</div><div><h3>몬토레 후쿠오카에서 2박째 <span class="badge">숙박 확인</span></h3><p>다음 날 아침 공항 이동을 위해 귀국편 수속과 짐을 미리 확인해요.</p></div></div></div></article>
 <article class="day" id="day5"><div class="day-title"><div class="date">02.24</div><div class="dow">수요일 · DAY 5</div><div class="theme">집으로</div></div><div class="steps">
 <div class="step"><div class="time pending">시간 미정</div><div><h3>호텔 체크아웃 → 공항 <span class="badge pending">이동편 미정</span></h3><p>국제선 수속 마감과 이동편을 확인한 뒤 호텔 출발 시각을 정해요. 지하철역은 국내선 쪽에 있어 국제선 이동에 여유가 필요해요.</p><div class="links"><a href="https://www.fukuoka-airport.jp/access/bus2.html" target="_blank" rel="noopener">공항 연결버스 안내 ↗</a></div></div></div>
-<div class="step"><div class="time">11:30<br>→ 12:50</div><div><h3>후쿠오카 → 인천 <span class="badge">항공 예약</span></h3><p>ZE646 · 수하물 조건은 항공권에서 확인해요.</p></div></div></div></article>
+<div class="step"><div class="time">11:30<br>→ 12:50</div><div><h3>후쿠오카 → 인천 <span class="badge">항공 예약</span></h3><p>ZE646 · 인천 제1터미널 도착. 돌아오는 편 위탁수하물은 기본 불포함입니다.</p></div></div>
+<div class="step"><div class="time pending">시각 확인</div><div><h3>제1터미널 발렛 차량 찾기 <span class="badge pending">예약 시각 확인</span></h3><p>예약 문자상 이용 예정 종료는 13:00이지만 항공편은 12:50 도착 예정이에요. 입국·수하물 수령 후 인수할 수 있도록 예약 시각 변경 필요 여부를 업체에 확인해요.</p><p class="support-note">업체 안내: 지하 3층 A32 정산소에서 주차대행료를 먼저 결제하고 열쇠를 받은 뒤, 출차할 때 주차료를 별도 정산해요. 현장 접수증을 확인하세요.</p><div class="links"><a href="https://maxerve-mparking.com/valet/" target="_blank" rel="noopener">발렛 이용 안내 ↗</a></div></div></div></div></article>
 </div></section>
 <section class="section" id="prepare"><h2>여행 전에 챙길 일</h2><p class="sub">미확인 항목을 모아두었어요. 유후인 왕복 버스는 아직 예약·결제하지 않았어요.</p>
 <div class="grid"><div class="info"><h3>🚌 교통과 료칸</h3><ul><li>2/21·2/22 유후인 왕복 버스 운행과 좌석 확인 후 예약</li><li>료칸 석식·조식 시간 선택, 도착 시각과 교통수단 전달</li><li>송영과 체크아웃 후 짐 보관 가능 여부 확인</li><li>료칸 숙박료 60,397엔은 현지 결제 · 입탕세는 별도 현금 납부, 총액 확인</li></ul><div class="links"><a href="https://www.highwaybus.com/gp/index" target="_blank" rel="noopener">버스 예약 확인 ↗</a></div></div>
-<div class="info"><h3>✈️ 항공과 호텔</h3><ul><li>항공 수하물과 국제선 수속 마감 확인</li><li>첫날 호텔 늦은 체크인과 두 호텔의 객실·결제 조건 확인</li><li>귀국일 공항 이동 방법과 호텔 출발 시각 정하기</li><li>식당·관광·쇼핑은 가족이 함께 선택</li></ul></div></div>
+<div class="info"><h3>✈️ 항공과 여행 준비</h3><ul><li>세 명의 여권정보 확인 후 등록 · 자동 체크인 처리 여부 확인</li><li>돌아오는 편 위탁수하물 신청 · 1인 15kg 45,000원 참고</li><li>로밍 신청</li><li>여행자 보험 신청</li><li>발렛 귀국 예약 시각·농협카드 혜택 확인</li><li>첫날 호텔 늦은 체크인과 두 호텔의 객실·결제 조건 확인</li><li>후쿠오카 호텔에서 공항으로 출발할 시각 정하기</li><li>식당·관광·쇼핑은 가족이 함께 선택</li></ul></div></div>
 <div class="notice">료칸 무료 취소는 기록상 <strong>2/15 23:59까지</strong>예요. 적용 조건은 예약 내역에서 다시 확인하세요. 길찾기는 숙소 안내상 체크인 메일의 지도 링크를 이용하세요.</div>
 </section>
 <p class="quiet">자료 기준 · 가족이 정리한 확정사항과 검토사항, 2026.12.27. 숙소 안내 일부는 다른 세션의 확인 내용을 전달받은 기록이에요. 예약 변경과 운행 여부는 실제 예약 내역과 공식 안내에서 다시 확인하세요.</p>
+<section class="section" id="budget"><details class="budget-panel"><summary>여행 예산 <span class="sr-only"></span></summary><div class="budget-content"><p class="budget-intro">가족 3명 기준 · 입력한 예산과 조사 당시 참고 금액이에요. 실제 결제액과 달라질 수 있습니다.</p><div class="budget-table-wrap"><table class="budget-table"><thead><tr><th scope="col">항목</th><th scope="col">금액</th><th scope="col">참고</th></tr></thead><tbody>
+<tr><td>항공</td><td>650,000원 + α</td><td>귀국편 위탁수하물 15kg 1인 45,000원 참고 · 수량 미정, 합계 제외</td></tr>
+<tr><td>숙소 · 1일차</td><td>440,000원</td><td>몬토레 라 스루 후쿠오카 · 사용자 입력</td></tr>
+<tr><td>숙소 · 2일차</td><td>530,000원</td><td>하치스노이토 예산 · 실제 현지 결제 60,397엔, 입탕세 별도</td></tr>
+<tr><td>숙소 · 3·4일차</td><td>660,000원</td><td>몬토레 후쿠오카 2박 합계 · 사용자 입력</td></tr>
+<tr><td>유후인 왕복 버스</td><td>16,260엔<br>약 134,958원</td><td>3명 왕복 · 2026년 12월 참고 요금, 100엔=830원 가정. 2027년 요금·좌석 미확인</td></tr>
+<tr><td>택시</td><td>미정</td><td>이용 구간과 횟수 결정 필요</td></tr>
+<tr><td>통신</td><td>30,000원</td><td>미정</td></tr>
+<tr><td>여행자 보험</td><td>30,000원</td><td>미정</td></tr>
+<tr><td>공항 주차대행</td><td>20,000원</td><td>일반 발렛 후불 · 농협카드 혜택 적용 여부 확인</td></tr>
+<tr><td>공항 주차료</td><td>45,000원</td><td>사용자 예상 · 실제 입출차 시간과 요금 확인</td></tr>
+<tr><td>공항 통행료 · 기름</td><td>20,000원</td><td>사용자 예상</td></tr>
+<tr><td>식비 · 쇼핑 · 기념품</td><td>미정</td><td>가족과 함께 정하기</td></tr>
+</tbody></table></div><div class="budget-total">현재 입력·참고 금액 합계 약 2,559,958원 + 미정 항목</div><div class="budget-compare"><h3>작년 고정비와 비교</h3><div class="compare-grid"><div><span>2026년 · 숙소 3박</span><strong>약 2,600,000원</strong><small>항공 · 교통 · 숙소</small></div><div><span>2027년 · 숙소 4박</span><strong>약 2,499,958원 + 미정</strong><small>항공 · 숙소 · 현재 입력된 교통 예산</small></div></div><p>올해 금액에는 추가 위탁수하물·택시 등 미정 교통비가 빠져 있고, 유후인 버스는 참고 요금과 환율로 계산했어요. 숙박일도 달라 최종 차액은 아직 비교할 수 없어요.</p></div><p class="budget-note">원화 입력·예산분 2,425,000원에 유후인 버스 환산 추정액을 더했어요. 공항 주차대행·주차·통행료와 기름값 85,000원을 포함했어요. 위탁수하물 추가, 택시, 식비·쇼핑, 입탕세는 포함되지 않았어요.</p><p class="budget-note">주차료 45,000원은 예상액이며 실제 입출차 시각에 따라 달라집니다. 주차대행료 20,000원의 농협카드 혜택 적용 여부는 카드와 이용 조건 확인이 필요해요. <a href="https://maxerve-mparking.com/valet/" target="_blank" rel="noopener">주차대행 안내 ↗</a> · <a href="https://www.airport.kr/ap_ko/969/subview.do" target="_blank" rel="noopener">공항 주차요금 ↗</a></p></div></details></section>
 </main></body></html>
