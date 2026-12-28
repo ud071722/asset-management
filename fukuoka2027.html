@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#19392f"><title>2027 후쿠오카 · 우리 가족 여행</title>
+<style>
+:root{--ink:#1e3330;--muted:#60716a;--cream:#f6f4ed;--green:#1e594b;--mint:#dfeee4;--line:#dce4db;--amber:#a96c24;--gold:#f6e9cc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.55}a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:0 22px}.hero{background:linear-gradient(125deg,#173d33 0%,#346d5b 62%,#85a58a 140%);color:#fff;padding:26px 0 36px}.back{font-size:.86rem;color:#d3e9db;text-decoration:none}.eyebrow{font-size:.76rem;letter-spacing:.15em;color:#c1dcca;font-weight:700;margin:34px 0 7px}.hero h1{font-size:clamp(2rem,5vw,3.7rem);line-height:1.1;margin:0 0 13px;letter-spacing:-.04em}.hero p{margin:0;color:#dcebe0}.hero-meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:21px}.pill{display:inline-block;border-radius:999px;padding:6px 12px;background:#ffffff1c;font-size:.82rem;font-weight:700}.nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav-inner{display:flex;gap:8px;overflow:auto;padding-top:10px;padding-bottom:10px}.nav a{white-space:nowrap;text-decoration:none;font-size:.82rem;font-weight:700;background:#f1f5f0;border-radius:999px;padding:7px 12px;color:#38594d}.section{padding:32px 0 0}.section h2{font-size:1.35rem;margin:0 0 6px;letter-spacing:-.02em}.sub{font-size:.9rem;color:var(--muted);margin:0 0 18px}.route{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.route-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px}.route-card small{display:block;color:var(--muted);font-weight:700}.route-card strong{display:block;margin-top:5px;font-size:.98rem}.route-card span{display:block;color:var(--muted);font-size:.8rem;margin-top:3px}.notice{background:#fff8e8;border:1px solid #efdcb6;color:#76551c;border-radius:15px;padding:15px 18px;margin-top:17px;font-size:.9rem}.day-list{display:grid;gap:16px}.day{display:grid;grid-template-columns:150px 1fr;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;scroll-margin-top:70px}.day-title{background:#e9f1e8;padding:21px}.day-title .date{font-size:1.5rem;font-weight:800;line-height:1.1}.day-title .dow{font-size:.86rem;color:#627568;margin-top:5px}.day-title .theme{font-weight:700;margin-top:22px;font-size:.92rem}.steps{padding:20px 22px}.step{display:grid;grid-template-columns:80px 1fr;gap:14px;position:relative;padding:0 0 19px}.step:last-child{padding-bottom:0}.time{font-size:.86rem;font-weight:800;color:#3d6858}.time.pending{color:#a06c2b}.step h3{margin:0 0 3px;font-size:1rem}.step p{margin:0;color:#627169;font-size:.88rem}.badge{font-size:.69rem;font-weight:800;vertical-align:middle;padding:3px 7px;border-radius:999px;background:var(--mint);color:#306c54;margin-left:5px;white-space:nowrap}.badge.pending{background:var(--gold);color:#8d611d}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}.links a,.button{display:inline-block;text-decoration:none;font-weight:700;color:var(--green);background:#eef5ef;border-radius:8px;padding:6px 9px;font-size:.79rem}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.info{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.info h3{margin:0 0 10px;font-size:1rem}.info ul{padding-left:1.15rem;margin:0;color:#52645b;font-size:.89rem}.info li+li{margin-top:7px}.quiet{font-size:.8rem;color:var(--muted);padding:27px 0 35px}.tag{color:#9b6722;font-weight:700}.foot-link{color:var(--green)}@media(max-width:660px){.wrap{padding-left:15px;padding-right:15px}.route{grid-template-columns:1fr 1fr}.day{grid-template-columns:1fr}.day-title{padding:14px 17px;display:flex;align-items:baseline;gap:9px}.day-title .theme{margin:0 0 0 auto}.day-title .date{font-size:1.2rem}.steps{padding:18px}.step{grid-template-columns:62px 1fr;gap:10px}.grid{grid-template-columns:1fr}.hero{padding-bottom:29px}.eyebrow{margin-top:26px}}
+.decisions{padding:24px;border:1px solid #e8d6ae;border-radius:18px;background:#fff9eb}.decisions h2{margin:0 0 5px}.decisions-intro{margin:0 0 16px;color:#76664e;font-size:.88rem}.decision-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.decision-item{background:#fff;border:1px solid #f0e1c5;border-radius:13px;padding:15px}.decision-number{display:block;color:#a9742b;font-size:.76rem;font-weight:800;letter-spacing:.08em}.decision-item h3{margin:4px 0 7px;font-size:.97rem}.decision-item p{margin:0;color:#68746d;font-size:.85rem;line-height:1.6}@media(max-width:660px){.decisions{padding:18px}.decision-list{grid-template-columns:1fr}}.route-card .hotel-map{display:inline-block;margin-top:9px;color:#1e594b;font-size:.78rem;font-weight:700;text-decoration:none}.route-card .hotel-map:hover{text-decoration:underline}.walk-route{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:12px 0;color:#51433c}.walk-route span{background:#fff7ed;border:1px solid #efd8bf;border-radius:10px;padding:7px 10px;font-size:.88rem;font-weight:700}.walk-route b{color:#b08165}.walk-note{font-size:.86rem!important;color:#6d625d!important;line-height:1.65}
+/* 차분한 회색 바탕과 날짜별 세로 일정 */
+:root{--ink:#17243a;--muted:#65748a;--cream:#f2f5f9;--green:#2563eb;--mint:#e9f2ff;--line:#dce4ee;--amber:#8d5a0a;--gold:#fff2d6}
+.hero{background:linear-gradient(125deg,#fff 55%,#edf5ff);color:var(--ink);border-bottom:1px solid var(--line)}
+.hero p{color:var(--muted)}
+.hero .eyebrow{color:#2563eb}
+.back{color:#4e6684}
+.pill{background:#e7f0ff;color:#2454a0}
+.nav{background:rgba(255,255,255,.97)}
+.nav a{background:#f1f5fa;color:#47617d}
+.nav a:first-child{background:#e8f0ff;color:#1d4fb4}
+.nav a:hover,.nav a:focus-visible{background:#dbeafe;color:#1748b5}
+.section{scroll-margin-top:70px}
+.decisions{background:#fff;border-color:#ccdffb;box-shadow:0 5px 18px #233b5c0a}
+.decisions h2{color:#c62828}
+.decisions-intro{color:var(--muted)}
+.decision-item{background:#f8fbff;border-color:#dfeafb}
+.decision-number{color:#2563eb}
+.decision-item p{color:#5f7187}
+.route-card{box-shadow:0 4px 14px #233b5c08}
+.route-card .hotel-map{margin-top:10px;color:#1748b5;background:#eaf2ff;border-radius:8px;padding:5px 9px}
+.route-card .hotel-map:hover{background:#dbeafe}
+.notice{background:#eef5ff;border-color:#d3e4ff;color:#345781}
+.day-list{gap:18px}
+.day{display:block;background:#fff;border:1px solid #cdd9e8;border-radius:18px;box-shadow:0 5px 20px #233b5c0a}
+.day-title{background:#fff;border-bottom:1px solid #e4ebf3;padding:16px 22px;display:flex;align-items:baseline;gap:10px}
+.day-title .date{font-size:1.4rem;color:#2454a0}
+.day-title .dow{color:var(--muted);margin:0}
+.day-title .theme{margin:0 0 0 auto;color:#465a74}
+.steps{padding:20px 22px;background:#f8fafd}
+.step,.step:last-child{display:grid;grid-template-columns:90px minmax(0,1fr);gap:14px;position:relative;padding:15px 18px;background:#fff;border:1px solid #dfe7f1;border-radius:13px;box-shadow:0 2px 8px #243d5c08}
+.step:not(:last-child){margin-bottom:38px}
+.step:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);height:29px;width:29px;display:grid;place-items:center;color:#2563eb;font-size:23px;font-weight:700;line-height:1}
+.time{color:#2352a0}.time.pending{color:#91610f}
+.step p{color:#64748b}
+.badge{color:#2458a5}.badge.pending{color:#805409}
+.links a,.button{color:#fff;background:#2563eb;padding:7px 10px}
+.links a:hover,.links a:focus-visible,.button:hover{background:#1748b5}
+.info ul{color:#5e7086}
+.foot-link{color:#1748b5}
+.walk-route{color:#284a77}
+.walk-route span{background:#f0f6ff;border-color:#d5e5fb}
+.walk-route b{color:#4777c5}
+.walk-note{color:#64748b!important}
+@media(max-width:660px){
+.day-title{padding:14px 17px;gap:8px;flex-wrap:wrap}
+.day-title .date{font-size:1.2rem}
+.day-title .theme{margin-left:auto}
+.steps{padding:15px}
+.step,.step:last-child{grid-template-columns:62px minmax(0,1fr);gap:10px;padding:14px}
+}
+</style></head>
+<body>
+<header class="hero"><div class="wrap">
+<a class="back" href="index.html">← 대시보드로 돌아가기</a>
+<p class="eyebrow">OUR FAMILY TRIP · 2027</p><h1>후쿠오카와 유후인,<br>우리 가족의 5일</h1>
+<p>여행의 순서와 예약 상태를 한눈에 살펴보세요.</p>
+<div class="hero-meta"><span class="pill">2.20 토 — 2.24 수</span><span class="pill">4박 5일</span><span class="pill">가족 3명</span></div>
+</div></header>
+<nav class="nav" aria-label="날짜로 이동"><div class="wrap nav-inner"><a href="#decide">결정할 사항</a><a href="#overview">여행 한눈에</a><a href="#day1">2/20 토</a><a href="#day2">2/21 일</a><a href="#day3">2/22 월</a><a href="#day4">2/23 화</a><a href="#day5">2/24 수</a><a href="#prepare">준비할 일</a></div></nav>
+<main class="wrap">
+<section class="section" id="decide"><div class="decisions"><h2>먼저 결정할 사항</h2><p class="decisions-intro">가족이 함께 선택한 뒤 일정에 반영해요.</p><div class="decision-list"><div class="decision-item"><span class="decision-number">01 · 일정과 교통</span><h3>유후인 관광거리 일정</h3><p>유후인 첫날(2/21) 또는 뒷날(2/22) 중 선택해요. 선택한 일정에 맞춰 왕복 버스를 예약하고, 도착 시간과 교통수단을 숙소에 메일로 알려주세요.</p></div><div class="decision-item"><span class="decision-number">02 · 후쿠오카</span><h3>텐진 맛집</h3><p>가족이 함께 가고 싶은 식당과 메뉴를 골라요.</p></div><div class="decision-item"><span class="decision-number">03 · 유후인</span><h3>유후인 맛집과 관광 포인트</h3><p>식사할 곳과 들르고 싶은 장소를 정해요.</p></div></div></div></section>
+<section class="section" id="overview"><h2>여행 한눈에</h2><p class="sub">항공편과 숙소를 연결한 큰 흐름이에요. 모든 시각은 한국·일본 현지 시각입니다.</p>
+<div class="route"><div class="route-card"><small>2/20 토 · 출발</small><strong>인천 → 후쿠오카</strong><span>18:15 → 19:35</span></div><div class="route-card"><small>2/20 · 첫 번째 숙소</small><strong>몬토레 라 스루</strong><span>후쿠오카 · 1박</span><a class="hotel-map" href="https://www.google.com/maps?cid=4690382155335311520" target="_blank" rel="noopener">지도 보기 ↗</a></div><div class="route-card"><small>2/21 · 두 번째 숙소</small><strong>하치스노이토</strong><span>유후인 · 1박</span><a class="hotel-map" href="https://www.google.com/maps?cid=15299002997143974321" target="_blank" rel="noopener">지도 보기 ↗</a></div><div class="route-card"><small>2/22–24 · 세 번째 숙소</small><strong>몬토레 후쿠오카</strong><span>후쿠오카 · 2박</span><a class="hotel-map" href="https://www.google.com/maps?cid=12343111889728697965" target="_blank" rel="noopener">지도 보기 ↗</a></div></div>
+<div class="notice"><strong>먼저 확인할 일</strong> &nbsp;유후인 왕복 버스는 아직 예약하지 않았어요. 운행·좌석을 확인한 뒤 료칸 도착 시간과 교통수단을 숙소에 알려주세요.</div></section>
+<section class="section"><h2>날짜별 여행 흐름</h2><p class="sub"><span class="badge">확정</span> 예약 또는 사용자 확인 &nbsp; <span class="badge pending">확인 필요</span> 아직 정하지 않은 이동·시간</p>
+<div class="day-list">
+<article class="day" id="day1"><div class="day-title"><div class="date">02.20</div><div class="dow">토요일 · DAY 1</div><div class="theme">후쿠오카로 출발</div></div><div class="steps">
+<div class="step"><div class="time">18:15<br>→ 19:35</div><div><h3>인천 → 후쿠오카 <span class="badge">항공 예약</span></h3><p>ZE649 · 후쿠오카 도착 후 입국하고 숙소로 이동합니다.</p></div></div>
+<div class="step"><div class="time pending">도착 후</div><div><h3>공항 → 텐진 <span class="badge pending">이동편 미정</span></h3><p>국제선 도착 후 이동편과 늦은 체크인 조건을 확인해요.</p><div class="links"><a href="https://www.fukuoka-airport.jp/access/bus2.html" target="_blank" rel="noopener">공항 연결버스 안내 ↗</a></div></div></div>
+<div class="step"><div class="time">1박</div><div><h3>호텔 몬토레 라 스루 후쿠오카 <span class="badge">숙박 확인</span></h3><p>2/20~21 · 객실·요금·체크인 상세는 예약 내역에서 확인</p><div class="links"><a href="https://www.hotelmonterey.co.jp/kr/lasoeur_fukuoka/" target="_blank" rel="noopener">호텔 공식 사이트 ↗</a><a href="https://www.google.com/maps?cid=4690382155335311520" target="_blank" rel="noopener">📍 구글 지도 ↗</a></div></div></div></div></article>
+<article class="day" id="day2"><div class="day-title"><div class="date">02.21</div><div class="dow">일요일 · DAY 2</div><div class="theme">유후인으로</div></div><div class="steps">
+<div class="step"><div class="time pending">시간 미정</div><div><h3>텐진 → 유후인 <span class="badge pending">버스 미예약</span></h3><p>2027년 실제 운행·좌석·요금 확인 후 예약합니다. 2026년 12월 조사한 참고편 09:55→12:17은 실제 여행일 운행 여부 미확인입니다.</p><div class="links"><a href="https://www.highwaybus.com/gp/index" target="_blank" rel="noopener">버스 예약 사이트 ↗</a><a href="https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/" target="_blank" rel="noopener">공식 노선 안내 ↗</a></div></div></div>
+<div class="step"><div class="time">15:00<br>~18:00</div><div><h3>하치스노이토 체크인 <span class="badge">숙박 예약</span></h3><p>유후인 1박 · 전용 노천탕 객실 · 석식과 조식 포함. 이동 시간과 숙소 도착 시각은 아직 미정이에요.</p><div class="links"><a href="https://yufuin-hachisunoito.co.jp/" target="_blank" rel="noopener">료칸 공식 사이트 ↗</a><a href="https://yufuin-hachisunoito.co.jp/access/" target="_blank" rel="noopener">교통 안내 ↗</a><a href="https://www.google.com/maps?cid=15299002997143974321" target="_blank" rel="noopener">📍 구글 지도 ↗</a></div></div></div>
+<div class="step"><div class="time pending">선택 필요</div><div><h3>저녁 식사와 온천 <span class="badge pending">식사 시각 미선택</span></h3><p>석식 시작은 18:00 또는 19:00 중 선택. 숙소에 도착 시간과 이동 수단을 미리 알려야 합니다.</p></div></div></div></article>
+<article class="day" id="day3"><div class="day-title"><div class="date">02.22</div><div class="dow">월요일 · DAY 3</div><div class="theme">유후인 → 후쿠오카</div></div><div class="steps">
+<div class="step"><div class="time pending">선택 필요</div><div><h3>료칸 조식 <span class="badge pending">시간 미선택</span></h3><p>07:00 또는 08:00 시작 중 선택합니다.</p></div></div>
+<div class="step"><div class="time">10:00<br>까지</div><div><h3>료칸 체크아웃 <span class="badge">안내 확인</span></h3><p>체크아웃 후 짐 보관과 무료 송영 운영은 확인이 필요합니다.</p></div></div>
+<div class="step"><div class="time pending">산책 제안</div><div><h3>유노츠보 거리에서 긴린코까지 <span class="badge pending">동선 검토 중</span></h3><p>료칸에서 거리 서쪽 입구로 걸어가 유노츠보 거리를 따라 긴린코를 둘러본 뒤 유후인역·버스센터로 이동합니다.</p><div class="walk-route" aria-label="산책 순서"><span>하치스노이토</span><b aria-hidden="true">→</b><span>B-speak · 시라타키교</span><b aria-hidden="true">→</b><span>유노츠보 거리</span><b aria-hidden="true">→</b><span>긴린코</span><b aria-hidden="true">→</b><span>유후인역 · 버스센터</span></div><p class="walk-note">료칸에서 B-speak까지는 지도상 도보 약 850m · 11분입니다. 거리 전체의 소요시간은 포함되지 않습니다. 체크아웃 후 짐 보관과 송영은 미확인이므로 짐을 맡길 장소에 따라 동선이 달라질 수 있습니다.</p><div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Ryokan+Hachisunoito,+Yufuin,+Oita,+Japan&amp;destination=B-speak,+Yufuin,+Oita,+Japan&amp;travelmode=walking" target="_blank" rel="noopener">거리 입구까지 도보 지도 ↗</a><a href="https://yufuin.gr.jp/spot/spot-1277/" target="_blank" rel="noopener">유노츠보 거리 안내 ↗</a></div></div></div>
+<div class="step"><div class="time pending">시간 미정</div><div><h3>유후인 → 텐진 <span class="badge pending">버스 미예약</span></h3><p>2026년 조사한 참고편 15:00→17:13은 여행일 운행·좌석 미확인입니다.</p><div class="links"><a href="https://www.highwaybus.com/gp/index" target="_blank" rel="noopener">버스 예약 사이트 ↗</a></div></div></div>
+<div class="step"><div class="time">2박</div><div><h3>호텔 몬토레 후쿠오카 <span class="badge">숙박 확인</span></h3><p>2/22~24 · 객실·체크인·대욕장 이용 조건은 확인이 필요해요.</p><div class="links"><a href="https://www.hotelmonterey.co.jp/fukuoka/" target="_blank" rel="noopener">호텔 공식 사이트 ↗</a><a href="https://www.google.com/maps?cid=12343111889728697965" target="_blank" rel="noopener">📍 구글 지도 ↗</a></div></div></div></div></article>
+<article class="day" id="day4"><div class="day-title"><div class="date">02.23</div><div class="dow">화요일 · DAY 4</div><div class="theme">가족과 함께</div></div><div class="steps">
+<div class="step"><div class="time pending">일정 미정</div><div><h3>후쿠오카에서 보내는 하루 <span class="badge pending">함께 정하기</span></h3><p>관광·쇼핑·식사는 아직 정하지 않았어요. 전날 컨디션과 가족의 취향에 맞춰 선택해요.</p></div></div>
+<div class="step"><div class="time">숙박</div><div><h3>몬토레 후쿠오카에서 2박째 <span class="badge">숙박 확인</span></h3><p>다음 날 아침 공항 이동을 위해 귀국편 수속과 짐을 미리 확인해요.</p></div></div></div></article>
+<article class="day" id="day5"><div class="day-title"><div class="date">02.24</div><div class="dow">수요일 · DAY 5</div><div class="theme">집으로</div></div><div class="steps">
+<div class="step"><div class="time pending">시간 미정</div><div><h3>호텔 체크아웃 → 공항 <span class="badge pending">이동편 미정</span></h3><p>국제선 수속 마감과 이동편을 확인한 뒤 호텔 출발 시각을 정해요. 지하철역은 국내선 쪽에 있어 국제선 이동에 여유가 필요해요.</p><div class="links"><a href="https://www.fukuoka-airport.jp/access/bus2.html" target="_blank" rel="noopener">공항 연결버스 안내 ↗</a></div></div></div>
+<div class="step"><div class="time">11:30<br>→ 12:50</div><div><h3>후쿠오카 → 인천 <span class="badge">항공 예약</span></h3><p>ZE646 · 수하물 조건은 항공권에서 확인해요.</p></div></div></div></article>
+</div></section>
+<section class="section" id="prepare"><h2>여행 전에 챙길 일</h2><p class="sub">미확인 항목을 모아두었어요. 유후인 왕복 버스는 아직 예약·결제하지 않았어요.</p>
+<div class="grid"><div class="info"><h3>🚌 교통과 료칸</h3><ul><li>2/21·2/22 유후인 왕복 버스 운행과 좌석 확인 후 예약</li><li>료칸 석식·조식 시간 선택, 도착 시각과 교통수단 전달</li><li>송영과 체크아웃 후 짐 보관 가능 여부 확인</li><li>료칸 숙박료 60,397엔은 현지 결제 · 입탕세는 별도 현금 납부, 총액 확인</li></ul><div class="links"><a href="https://www.highwaybus.com/gp/index" target="_blank" rel="noopener">버스 예약 확인 ↗</a></div></div>
+<div class="info"><h3>✈️ 항공과 호텔</h3><ul><li>항공 수하물과 국제선 수속 마감 확인</li><li>첫날 호텔 늦은 체크인과 두 호텔의 객실·결제 조건 확인</li><li>귀국일 공항 이동 방법과 호텔 출발 시각 정하기</li><li>식당·관광·쇼핑은 가족이 함께 선택</li></ul></div></div>
+<div class="notice">료칸 무료 취소는 기록상 <strong>2/15 23:59까지</strong>예요. 적용 조건은 예약 내역에서 다시 확인하세요. 길찾기는 숙소 안내상 체크인 메일의 지도 링크를 이용하세요.</div>
+</section>
+<p class="quiet">자료 기준 · 가족이 정리한 확정사항과 검토사항, 2026.12.27. 숙소 안내 일부는 다른 세션의 확인 내용을 전달받은 기록이에요. 예약 변경과 운행 여부는 실제 예약 내역과 공식 안내에서 다시 확인하세요.</p>
+</main></body></html>
