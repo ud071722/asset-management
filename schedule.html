@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>주하의 주간 일정</title>
+<link rel="stylesheet" href="style.css?v=1.1">
+<style>
+body{min-width:0!important;padding:1.5rem!important;background:#f4f6fb}
+.schedule{max-width:1150px;margin:auto;color:#243047}.back{display:inline-block;margin-bottom:1rem;color:#5146bd}
+h1{margin:0 0 .4rem}h2{margin:0 0 .6rem}.intro,.hint{color:#64748b;line-height:1.6}.panel{background:#fff;border:1px solid #e6eaf1;border-radius:18px;padding:1.35rem;margin:1.3rem 0;box-shadow:0 6px 26px #25345b0b}
+.guide{padding-left:1.2rem;margin:.5rem 0;line-height:1.5}.guide li+li{margin-top:.15rem}.scroll{overflow-x:auto}.timetable{min-width:720px;display:grid;grid-template-columns:56px repeat(5,minmax(125px,1fr));border-left:1px solid #dce2ed;border-top:1px solid #dce2ed}
+.head{padding:12px 6px;text-align:center;font-weight:700;background:#f5f7fb;border-right:1px solid #dce2ed;border-bottom:1px solid #dce2ed}.head.play{background:#f0eafd;color:#6543ad}
+.axis,.column{height:660px;position:relative;border-right:1px solid #dce2ed;border-bottom:1px solid #dce2ed;background:repeating-linear-gradient(to bottom,transparent 0,transparent 59px,#e6eaf1 59px,#e6eaf1 60px)}
+.axis{background:#fafbfe}.tick{position:absolute;right:8px;transform:translateY(-50%);font-size:.78rem;color:#68748a}.tick.first{transform:none;top:3px!important}
+.event{position:absolute;left:4px;right:4px;top:calc(var(--start) * 1px);height:calc(var(--duration) * 1px);box-sizing:border-box;border-radius:7px;padding:5px 6px;background:#def0e7;border-left:3px solid #4aab81;color:#1d6049;font-size:.8rem;line-height:1.25;overflow:hidden}.event strong{display:block}.event.school{background:#dcefe7;border-color:#50a17e;color:#245a47}.event.playtime{background:repeating-linear-gradient(135deg,#ffe3e6,#ffe3e6 10px,#ffd6dc 10px,#ffd6dc 20px);border-color:#d67c89;color:#743640}.event.meal{background:#ffed52;border-color:#c99e00;color:#514000}.event.english{background:#e9e5fa;border-color:#8c76c9;color:#4b397e}.event.math{background:#fff0d8;border-color:#e1a43e;color:#74510d}.event.language{background:#ffe2d2;border-color:#db9870;color:#75432b}.event.swim{background:#dcf1fa;border-color:#58a7c7;color:#245e78}.event small{font-size:.72rem}.marker{position:absolute;left:4px;right:4px;top:calc(var(--start) * 1px);font-size:.72rem;color:#7046ad;font-weight:700;line-height:1.25;background:#f1e9ff;border-radius:5px;padding:3px;z-index:2}
+.unscheduled{padding:10px 6px;background:#fbfbff;border-right:1px solid #dce2ed;border-bottom:1px solid #dce2ed;font-size:.72rem;line-height:1.5;min-height:124px}.unscheduled b{display:block;color:#62508c;margin-bottom:4px}.legend{display:flex;gap:1rem;flex-wrap:wrap;margin:.8rem 0;color:#5b6578;font-size:.85rem}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;background:#def0e7}.dot.math{background:#f6c97d}.dot.language{background:#ffe2d2}.dot.swim{background:#8fd1e9}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}.day{background:#f8f9fc;border-radius:12px;padding:1rem}.day h3{margin:0 0 .6rem}.day ul{padding-left:1.15rem;margin:0;line-height:1.7}.day li+li{margin-top:.3rem}.note{background:#f4effe;border-radius:12px;padding:1rem;line-height:1.7;margin-top:1rem}
+@media(max-width:600px){body{padding:.75rem!important}.panel{padding:1rem}.hint{font-size:.85rem}}
+</style>
+</head>
+<body><main class="schedule">
+<a class="back" href="index.html">← 대시보드로 돌아가기</a>
+<h1>📅 주하의 주간 일정</h1>
+<p class="intro">2026년 12월 7일 일과표와 가족이 정한 약속을 바탕으로 작성했어요. 새 학기 시간표가 나오면 다시 확인해요.</p>
+<section class="panel" aria-labelledby="weekly-title">
+<h2 id="weekly-title">한눈에 보는 주간 시간표</h2>
+<ul class="hint guide"><li>08:00~22:00 · 09:00~13:00 학교 시간은 압축 표시</li><li>수·금 놀이시간은 식사 30분을 제외한 최대치 · 이동 시간은 별도</li><li>식사 칸은 임시 위치 · 월·화·목은 MYBOX 일과표 참고</li></ul>
+<div class="legend"><span><i class="dot"></i>학교 · 방송댄스</span><span><i class="dot math"></i>수학</span><span><i class="dot" style="background:#ffed52"></i>식사 · 위치 참고</span><span><i class="dot language"></i>논술</span><span><i class="dot" style="background:#bcaeea"></i>영어학원</span><span><i class="dot" style="background:#ffe3e6"></i>친구와 놀이 · 최대 시간</span><span><i class="dot swim"></i>수영</span></div>
+<div class="scroll"><div class="timetable">
+<div class="head">시간</div><div class="head">월</div><div class="head">화</div><div class="head play">수 · 놀이</div><div class="head">목</div><div class="head play">금 · 놀이</div>
+<div class="axis"><span class="tick first" style="top:0px">08:00</span><span class="tick" style="top:60px">09:00</span><span class="tick" style="top:120px">13:00</span><span class="tick" style="top:180px">14:00</span><span class="tick" style="top:240px">15:00</span><span class="tick" style="top:300px">16:00</span><span class="tick" style="top:360px">17:00</span><span class="tick" style="top:420px">18:00</span><span class="tick" style="top:480px">19:00</span><span class="tick" style="top:540px">20:00</span><span class="tick" style="top:600px">21:00</span><span class="tick" style="top:656px">22:00</span></div>
+<div class="column"><div class="event school" style="--start:40;--duration:170"><strong>학교</strong><small>08:40~08:50 등교<br>14:30 수업 종료</small></div><div class="event meal" style="--start:360;--duration:50"><strong>저녁 식사</strong><small>위치 참고</small></div><div class="marker" style="--start:410">17:50 셔틀 탑승</div><div class="event english" style="--start:440;--duration:120"><strong>영어학원</strong><small>18:20~20:20</small></div></div>
+<div class="column"><div class="event school" style="--start:40;--duration:170"><strong>학교</strong><small>08:40~08:50 등교<br>14:30 수업 종료</small></div><div class="event math" style="--start:330;--duration:90"><strong>수학 과외</strong><small>16:30~18:00</small></div><div class="event meal" style="--start:420;--duration:45"><strong>저녁 식사</strong><small>위치 참고</small></div></div>
+<div class="column"><div class="event school" style="--start:40;--duration:120"><strong>학교</strong><small>08:40~08:50 등교<br>13:40 수업 종료</small></div><div class="event" style="--start:210;--duration:80"><strong>방송댄스</strong><small>14:30~15:50</small></div><div class="event meal" style="--start:290;--duration:30"><strong>식사 30분</strong></div><div class="event playtime" style="--start:320;--duration:75"><strong>친구와 놀이</strong><small>최대 약 75분<br>이동 시간 별도</small></div><div class="marker" style="--start:395">17:35 놀이 마침<br>17:50 셔틀 탑승</div><div class="event english" style="--start:440;--duration:120"><strong>영어학원</strong><small>18:20~20:20</small></div></div>
+<div class="column"><div class="event school" style="--start:40;--duration:170"><strong>학교</strong><small>08:40~08:50 등교<br>14:30 수업 종료</small></div><div class="event math" style="--start:270;--duration:90"><strong>수학</strong><small>15:30~17:00</small></div><div class="event meal" style="--start:390;--duration:60"><strong>저녁 식사</strong><small>위치 참고</small></div><div class="event swim" style="--start:455;--duration:95"><strong>수영</strong><small>18:35~20:10</small></div></div>
+<div class="column"><div class="event school" style="--start:40;--duration:170"><strong>학교</strong><small>08:40~08:50 등교<br>14:30 수업 종료</small></div><div class="event language" style="--start:240;--duration:90"><strong>논술</strong><small>15:00~16:30</small></div><div class="event meal" style="--start:330;--duration:30"><strong>식사 30분</strong></div><div class="event playtime" style="--start:360;--duration:35"><strong>놀이 최대 35분</strong></div><div class="marker" style="--start:395">17:35 놀이 마침<br>17:50 셔틀 탑승</div><div class="event english" style="--start:440;--duration:120"><strong>영어학원</strong><small>18:20~20:20</small></div></div>
+<div class="unscheduled"><b>시각 미정</b></div>
+<div class="unscheduled"><b>월</b>영어 숙제 약 40분</div>
+<div class="unscheduled"><b>화</b>영어 단어 약 15분<br>수학 숙제 일부</div>
+<div class="unscheduled"><b>수</b>수학·영어 숙제</div>
+<div class="unscheduled"><b>목</b>수영 후 책 읽기</div>
+<div class="unscheduled"><b>금·토·일</b>수학 숙제<br>영어 숙제<br>주말에 자유롭게 나누어 하기</div>
+</div></div>
+<p class="hint">영어학원은 월·수·금 18:20~20:20이고, 17:50에 셔틀을 타요. 학교 칸은 08:40~08:50 등교부터 수업 종료까지이며 수요일 하교는 방송댄스 이후예요.</p>
+</section>
+<section class="panel"><h2>요일별 상세 일정</h2><p class="hint">식사·놀이·숙제의 시작 시각은 정해진 순서와 소요 시간으로 표시했어요.</p>
+<div class="details">
+<section class="day"><h3>월요일</h3><ul><li>14:30 수업 종료</li><li>저녁 식사 → 17:50 셔틀 탑승 → 영어학원 18:20~20:20</li><li>학원 후 영어 숙제 약 40분 · 수요일까지</li></ul></section>
+<section class="day"><h3>화요일</h3><ul><li>14:30 수업 종료</li><li>영어 시험 단어 공부 약 15분</li><li>16:30~18:00 수학 과외</li><li>저녁에 수학 숙제 일부</li></ul></section>
+<section class="day"><h3>수요일 · 친구와 놀기</h3><ul><li>13:40 수업 종료 · 14:30~15:50 방송댄스</li><li>집에서 식사 약 30분 → 친구들과 놀기</li><li>17:35 놀이를 마치고 집으로 출발</li><li>가방 정리 후 17:50 셔틀 탑승</li><li>영어학원 18:20~20:20</li><li>저녁에 수학 숙제와 금요일까지인 영어 숙제 마무리</li></ul></section>
+<section class="day"><h3>목요일</h3><ul><li>14:30 수업 종료 · 15:30~17:00 수학</li><li>저녁 식사 후 18:35~20:10 수영</li><li>수영 후 책 읽기 위주</li></ul></section>
+<section class="day"><h3>금요일 · 친구와 놀기</h3><ul><li>14:30 수업 종료 · 15:00~16:30 논술</li><li>집에서 식사 약 30분 → 친구들과 놀기</li><li>17:35 놀이를 마치고 집으로 출발</li><li>가방 정리 후 17:50 셔틀 탑승</li><li>영어학원 18:20~20:20</li></ul></section>
+<section class="day"><h3>금·토·일 숙제</h3><ul><li>수학 숙제와 영어 숙제를 금·토·일에 자유롭게 나누어 하기</li><li>그 외 주말 일정은 가족과 함께 정하기</li></ul></section>
+</div><div class="note"><strong>수·금 약속</strong><br>밥을 먹은 뒤 친구들과 놀아요. 놀이시간은 식사 30분을 뺀 최대치로, 이동 시간은 별도예요. 17:35에는 놀던 곳에서 집으로 출발하고, 가방을 챙겨 17:50에 셔틀을 타요.</div>
+</section>
+</main></body></html>
